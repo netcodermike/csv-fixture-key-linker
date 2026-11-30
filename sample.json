@@ -1,0 +1,22 @@
+{
+  "tables": [
+    {
+      "name": "people",
+      "path": "people.csv",
+      "key": "person_id"
+    },
+    {
+      "name": "bookings",
+      "path": "bookings.csv",
+      "key": "booking_id"
+    }
+  ],
+  "relationships": [
+    {
+      "fromTable": "bookings",
+      "fromColumn": "person_id",
+      "toTable": "people",
+      "allowBlank": true
+    }
+  ]
+}

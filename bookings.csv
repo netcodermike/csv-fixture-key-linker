@@ -1,0 +1,6 @@
+booking_id,person_id,note
+b-1,u-01,"Moves to Tuesday
+if needed"
+b-2,u-02,Duplicate key in people
+b-3,u-99,Missing person
+b-4,,Guest slot
